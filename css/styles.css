@@ -1118,5 +1118,16 @@ body {
     }
 }
 
+/* EFECTO HOVER DE LOS BOTONES */
+
+.hero-buttons a {
+    transition: all 0.3s ease;
+}
+
+.hero-buttons a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 18px rgba(0, 229, 255, 0.35);
+}
+
 
 
